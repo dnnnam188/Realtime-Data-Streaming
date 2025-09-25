@@ -1,0 +1,91 @@
+[2025-09-06T16:44:45.698+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: streaming_info_human.stream_human_data scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T16:44:45.720+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: streaming_info_human.stream_human_data scheduled__2025-09-05T00:00:00+00:00 [queued]>
+[2025-09-06T16:44:45.721+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-09-06T16:44:45.763+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): stream_human_data> on 2025-09-05 00:00:00+00:00
+[2025-09-06T16:44:45.775+0000] {standard_task_runner.py:57} INFO - Started process 187 to run task
+[2025-09-06T16:44:45.790+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'streaming_info_human', 'stream_human_data', 'scheduled__2025-09-05T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/stream.py', '--cfg-path', '/tmp/tmpeogoxyr4']
+[2025-09-06T16:44:45.801+0000] {standard_task_runner.py:85} INFO - Job 3: Subtask stream_human_data
+[2025-09-06T16:44:46.091+0000] {task_command.py:415} INFO - Running <TaskInstance: streaming_info_human.stream_human_data scheduled__2025-09-05T00:00:00+00:00 [running]> on host 7b51139f136e
+[2025-09-06T16:44:46.586+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='namdoan' AIRFLOW_CTX_DAG_ID='streaming_info_human' AIRFLOW_CTX_TASK_ID='stream_human_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-05T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-05T00:00:00+00:00'
+[2025-09-06T16:44:47.807+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:47.810+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:51.899+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:51.901+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:53.274+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:53.275+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:54.647+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:54.649+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:56.404+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:56.406+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:58.325+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:58.327+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:44:59.733+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:44:59.738+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:01.108+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:01.110+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:02.488+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:02.490+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:03.884+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:03.886+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:05.273+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:05.275+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:06.844+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:06.846+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:08.606+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:08.608+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:09.959+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:09.961+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:11.346+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:11.348+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:12.710+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:12.712+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:14.077+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:14.078+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:16.471+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:16.472+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:17.795+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:17.797+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:19.135+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:19.137+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:20.466+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:20.467+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:22.503+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:22.505+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:23.867+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:23.869+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:25.226+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:25.228+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:26.582+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:26.584+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:28.016+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:28.018+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:29.378+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:29.381+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:30.742+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:30.744+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:32.120+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:32.121+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:33.478+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:33.479+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:34.864+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:34.867+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:36.240+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:36.243+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:37.606+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:37.608+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:38.977+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:38.978+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:40.333+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:40.334+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:41.691+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:41.693+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:43.061+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:43.062+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:44.440+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:44.441+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:45.795+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:45.797+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:46.799+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-09-06T16:45:46.855+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=streaming_info_human, task_id=stream_human_data, execution_date=20250905T000000, start_date=20250906T164445, end_date=20250906T164546
+[2025-09-06T16:45:46.926+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2025-09-06T16:45:46.999+0000] {taskinstance.py:2784} INFO - 0 downstream tasks scheduled from follow-on schedule check

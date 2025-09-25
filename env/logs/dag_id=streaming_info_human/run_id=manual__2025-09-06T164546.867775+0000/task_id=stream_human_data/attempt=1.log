@@ -1,0 +1,165 @@
+[2025-09-06T16:45:49.648+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: streaming_info_human.stream_human_data manual__2025-09-06T16:45:46.867775+00:00 [queued]>
+[2025-09-06T16:45:49.662+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: streaming_info_human.stream_human_data manual__2025-09-06T16:45:46.867775+00:00 [queued]>
+[2025-09-06T16:45:49.663+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 1
+[2025-09-06T16:45:49.698+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): stream_human_data> on 2025-09-06 16:45:46.867775+00:00
+[2025-09-06T16:45:49.708+0000] {standard_task_runner.py:57} INFO - Started process 202 to run task
+[2025-09-06T16:45:49.714+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'streaming_info_human', 'stream_human_data', 'manual__2025-09-06T16:45:46.867775+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/stream.py', '--cfg-path', '/tmp/tmpferimw6f']
+[2025-09-06T16:45:49.720+0000] {standard_task_runner.py:85} INFO - Job 4: Subtask stream_human_data
+[2025-09-06T16:45:49.981+0000] {task_command.py:415} INFO - Running <TaskInstance: streaming_info_human.stream_human_data manual__2025-09-06T16:45:46.867775+00:00 [running]> on host 7b51139f136e
+[2025-09-06T16:45:50.334+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='namdoan' AIRFLOW_CTX_DAG_ID='streaming_info_human' AIRFLOW_CTX_TASK_ID='stream_human_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-06T16:45:46.867775+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-06T16:45:46.867775+00:00'
+[2025-09-06T16:45:50.710+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:50.712+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:52.534+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:52.536+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:53.854+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:53.856+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:55.177+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:55.179+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:56.502+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:56.503+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:57.827+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:57.829+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:45:59.147+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:45:59.149+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:00.471+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:00.473+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:01.817+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:01.820+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:03.149+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:03.151+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:04.472+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:04.474+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:05.797+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:05.799+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:07.128+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:07.130+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:08.495+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:08.497+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:10.207+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:10.209+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:11.542+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:11.545+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:12.870+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:12.872+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:14.192+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:14.193+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:15.511+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:15.512+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:16.833+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:16.835+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:18.477+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:18.486+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:20.490+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:20.496+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:34.830+0000] {stream.py:47} ERROR - An error :HTTPSConnectionPool(host='randomuser.me', port=443): Max retries exceeded with url: /api/ (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7dafdec27c10>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
+[2025-09-06T16:46:34.565+0000] {job.py:219} ERROR - Job heartbeat got an exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 691, in __connect
+    pool.logger.debug("Error on connect(): %s", e)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+  File "/home/airflow/.local/lib/python3.9/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: could not translate host name "postgres" to address: Temporary failure in name resolution
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.9/site-packages/airflow/jobs/job.py", line 190, in heartbeat
+    session.merge(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 3056, in merge
+    return self._merge(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 3136, in _merge
+    merged = self.get(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 2853, in get
+    return self._get_impl(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 2975, in _get_impl
+    return db_load_fn(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/loading.py", line 530, in load_on_pk_identity
+    session.execute(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 1716, in execute
+    conn = self._connection_for_bind(bind)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 1555, in _connection_for_bind
+    return self._transaction._connection_for_bind(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/orm/session.py", line 750, in _connection_for_bind
+    conn = bind.connect()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/future/engine.py", line 406, in connect
+    return super(Engine, self).connect()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 3325, in connect
+    return self._connection_cls(self, close_with_result=close_with_result)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 96, in __init__
+    else engine.raw_connection()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 3404, in raw_connection
+    return self._wrap_pool_connect(self.pool.connect, _connection)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 3374, in _wrap_pool_connect
+    Connection._handle_dbapi_exception_noconnection(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 2208, in _handle_dbapi_exception_noconnection
+    util.raise_(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/base.py", line 3371, in _wrap_pool_connect
+    return fn()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 327, in connect
+    return _ConnectionFairy._checkout(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 894, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 493, in checkout
+    rec = pool._do_get()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/impl.py", line 256, in _do_get
+    return self._create_connection()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 273, in _create_connection
+    return _ConnectionRecord(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 388, in __init__
+    self.__connect()
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 691, in __connect
+    pool.logger.debug("Error on connect(): %s", e)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/util/langhelpers.py", line 70, in __exit__
+    compat.raise_(
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/util/compat.py", line 211, in raise_
+    raise exception
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/pool/base.py", line 686, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/create.py", line 574, in connect
+    return dialect.connect(*cargs, **cparams)
+  File "/home/airflow/.local/lib/python3.9/site-packages/sqlalchemy/engine/default.py", line 598, in connect
+    return self.dbapi.connect(*cargs, **cparams)
+  File "/home/airflow/.local/lib/python3.9/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) could not translate host name "postgres" to address: Temporary failure in name resolution
+
+(Background on this error at: https://sqlalche.me/e/14/e3q8)
+[2025-09-06T16:46:44.901+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:44.920+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:48.330+0000] {local_task_job_runner.py:294} WARNING - State of this instance has been externally set to None. Terminating instance.
+[2025-09-06T16:46:48.363+0000] {process_utils.py:131} INFO - Sending 15 to group 202. PIDs of all processes in the group: [202]
+[2025-09-06T16:46:48.365+0000] {process_utils.py:86} INFO - Sending the signal 15 to group 202
+[2025-09-06T16:46:49.149+0000] {taskinstance.py:1632} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-09-06T16:46:49.168+0000] {stream.py:47} ERROR - An error :Task received SIGTERM signal
+[2025-09-06T16:46:53.487+0000] {logging_mixin.py:151} INFO - Data sent: {formatted_data}
+[2025-09-06T16:46:53.519+0000] {logging_mixin.py:151} INFO - Success
+[2025-09-06T16:46:54.676+0000] {python.py:194} INFO - Done. Returned value was: None
+[2025-09-06T16:46:59.581+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=streaming_info_human, task_id=stream_human_data, execution_date=20250906T164546, start_date=20250906T164549, end_date=20250906T164659
+[2025-09-06T16:46:59.774+0000] {process_utils.py:79} INFO - Process psutil.Process(pid=202, status='terminated', exitcode=0, started='16:45:49') (202) terminated with exit code 0
