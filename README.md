@@ -37,8 +37,3 @@ This pipeline automates the process of:
 
 ---
 
-## 🛠️ Setup & Usage Guide
-### Prerequisites
- * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
- * [Git](https://git-scm.com/)
-
